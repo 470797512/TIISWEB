@@ -444,6 +444,7 @@ function alignCurrentResourceNav() {
 function buildSiteSearch() {
   const pages = [
     ['News', 'Campus announcements and community milestones.', 'news', 'news announcements campus updates events'],
+    ['TIIS Celebrates the Class of 2026 at Graduation Ceremony in Sydney', 'Graduate addresses, awards and photographs from the ceremony at the Sydney Masonic Centre on 30 October 2026.', 'news-sydney-graduation-2026', 'news graduation sydney class 2026 academic excellence leadership community engagement trevor clark john chelliah phebe devadattam roshelle ming alvaran apsara chhetri rob mctaggart intel'],
     ['TIIS Melbourne Celebrates the Class of 2026: Honouring Excellence, Inspiring Tomorrow', 'Highlights and photographs from the Melbourne graduation ceremony on 20 November 2026, including graduate awards and guest speaker Dr Ari Pinar.', 'news-melbourne-graduation-2026', 'news graduation melbourne class 2026 wheeler ceremony awards excellence leadership hassan nawaz arshiya bikash thapa shenhao wang krizia marian fernandez abellon ari pinar'],
     ['TIIS Graduation Ceremony 2026', 'Sydney: 30 October at Sydney Masonic Centre. Melbourne: 20 November at The Wheeler Centre. Eligible graduands should check their email.', 'news-graduation-2026', 'graduation graduands ceremony 2026 sydney melbourne wheeler masonic rsvp gown'],
     ['Courses', 'Explore all undergraduate, postgraduate and online courses.', 'courses', 'courses study programs'],
